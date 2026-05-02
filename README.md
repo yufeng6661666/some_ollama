@@ -1,0 +1,2 @@
+# some_ollama
+这里存储了Windows的Ollama的安装包版本，以解决国内下载慢的问题
